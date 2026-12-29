@@ -1,0 +1,10 @@
+{
+    "message": "Vehicle deleted successfully",
+    "vehicle": {
+        "id": 1,
+        "vehicleName": "Hyundai Venue",
+        "vehicleNumber": "HR26AB1234",
+        "type": "SUV",
+        "price": 1200000
+    }
+}
